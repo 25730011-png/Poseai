@@ -267,7 +267,7 @@ b, strong { font-weight: 700; }
 .part-alert .btn { height: 42px; font-size: 13px; }
 
 .stretch-card { background: #fff; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
-.stretch-fig { position: relative; height: 220px; background: var(--soft); border-radius: 20px; display: flex; align-items: center; justify-content: center; overflow: hidden; color: var(--muted); font-size: 12px; }
+.stretch-fig { position: relative; height: 220px; background: #E2EAD9; border-radius: 20px; display: flex; align-items: center; justify-content: center; overflow: hidden; color: var(--muted); font-size: 12px; }
 .stretch-fig img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .stretch-fig .badge { position: absolute; top: 16px; right: 16px; }
 .stretch-fig .badge.good { background: #fff; color: var(--blue); }
@@ -784,7 +784,7 @@ a.tile b { padding-right: 26px; }
 .pose-buddy[data-state="bad"] .neck { stroke: #CDEBC9; }
 .pose-buddy[data-state="bad"] .mouth { d: path("M53 47q7 -4 14 0"); }
 
-.focus-tile { position: relative; padding-right: 116px; min-height: 96px !important; background: linear-gradient(120deg, #EEF2E6, #E6EDDF) !important; }
+.focus-tile { position: relative; padding-right: 128px; min-height: 96px !important; background: linear-gradient(120deg, #EEF2E6, #E6EDDF) !important; }
 .focus-setup, .focus-result { background: #fff; border-radius: 20px; padding: 22px 18px; display: flex; flex-direction: column; gap: 14px; align-items: stretch; text-align: center; }
 .focus-q { font-size: 16px; font-weight: 700; }
 .focus-min { height: 48px; }
@@ -816,7 +816,7 @@ a.tile b { padding-right: 26px; }
 .btn-row2 .btn { border: 1px solid var(--line); }
 .fr-title { font-size: 17px; }
 
-.focus-tile .focus-art { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 104px; height: auto; pointer-events: none; }
+.focus-tile .focus-art { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 112px; height: auto; pointer-events: none; }
 
 /* ===== v92: 그린 테마 (세이지·크림 + 주황 포인트) ===== */
 /* 히어로: 연한 세이지 + 오른쪽 진한 초록 곡선 */
@@ -859,7 +859,7 @@ a.tile b { padding-right: 26px; }
 .stretch-fig { background: #E7EEE0; }
 
 /* 공부 타이머 시작 화면 (시안) */
-.focus-setup .focus-hero { display: block; width: 190px; height: auto; margin: 4px auto 0; }
+.focus-setup .focus-hero { display: block; width: 220px; height: auto; margin: 4px auto 0; }
 .focus-min { background: #F1F0E8; border: 1px solid var(--line); }
 .focus-min > button.active { background: #E7EEE0; color: var(--blue); box-shadow: inset 0 0 0 1.5px #6FA37F; font-weight: 700; }
 .focus-sound input { accent-color: var(--blue); }
@@ -890,8 +890,6 @@ label.set-row { cursor: pointer; }
 .switch:checked { background: var(--blue); }
 .switch:checked::after { transform: translateX(20px); }
 /* 예시 데이터 보는 중 배너 */
-.demo-banner { position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 8px 12px; background: #FBE9DF; color: #9A4320; font-size: 12px; font-weight: 700; }
-.demo-banner button { border: 0; border-radius: 10px; padding: 3px 10px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; cursor: pointer; }
 .home-panel .tile.wide + .tile.wide { margin-top: 10px; }
 
 /* ===== v96: 기록 - 공부 중 자세 요약 ===== */

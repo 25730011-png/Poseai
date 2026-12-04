@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Poppins:wght@700;800&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=96">
+  <link rel="stylesheet" href="css/style.css?v=97">
 </head>
 <body>
 
@@ -23,7 +23,6 @@
     <a href="#login" class="header-login" id="login-link">로그인</a>
   </header>
 
-  <div class="demo-banner" id="demo-banner" hidden>예시 데이터를 보고 있어요 <button type="button" id="demo-off">끄기</button></div>
 
   <!-- 사이드바 (☰ 누르면 왼쪽에서 열림) -->
   <div id="sidebar-dim" class="sidebar-dim" hidden></div>
@@ -93,7 +92,7 @@
 
         <!-- 측정하기 -->
         <div class="home-panel" id="t-measure" role="tabpanel">
-          <a href="#focus" class="tile wide focus-tile"><b>공부 타이머 · 자세 지킴이</b><small>공부하는 동안 목이 나오면 포즈가 알려 줘요</small><img class="focus-art" src="pages/asset/images/study-buddy.svg" alt="" width="104" height="83"></a>
+          <a href="#focus" class="tile wide focus-tile"><b>공부 타이머 · 자세 지킴이</b><small>공부하는 동안 목이 나오면 포즈가 알려 줘요</small><img class="focus-art" src="pages/asset/images/study-buddy.png" alt="" width="112" height="77"></a>
           <div class="tile-grid two">
             <a href="#measure" class="tile big">
               <b>체형 측정</b><small>정면·측면 5초씩<br>자동으로 측정해요</small>
@@ -139,7 +138,7 @@
         <!-- 도움말 -->
         <div class="home-panel" id="t-help" role="tabpanel" hidden>
           <a href="#faq" class="tile wide"><b>AI 자세 코치 포즈봇</b><small>자세에 대해 궁금한 걸 물어보세요</small></a>
-          <a href="#settings" class="tile wide"><b>설정</b><small>예시 데이터 · 측정 주기 · 알림 소리 · 기록 관리</small></a>
+          <a href="#settings" class="tile wide"><b>설정</b><small>측정 주기 · 알림 소리 · 계정과 기록 관리</small></a>
           <div class="faq-quick">
             <a href="#faq">측정값이 매번 달라요</a>
             <a href="#faq">영상이 저장되나요?</a>
@@ -320,7 +319,7 @@
 
         <!-- 시작 전 -->
         <div class="focus-setup" id="focus-setup">
-          <img class="focus-hero" src="pages/asset/images/focus-setup.svg" alt="" width="200" height="150">
+          <img class="focus-hero" src="pages/asset/images/study-buddy.png" alt="" width="220" height="151">
           <p class="focus-q">몇 분 집중할까요?</p>
           <div class="segment focus-min" role="radiogroup" aria-label="시간">
             <button type="button" data-min="25" class="active">25분</button>
@@ -402,15 +401,7 @@
       <div class="wrap">
         <div class="page-head">
           <h1 class="page-title">설정</h1>
-          <p class="page-sub">예시 데이터, 측정 주기, 알림 소리, 기록을 관리해요</p>
-        </div>
-
-        <h2 class="set-group">체험 · 발표</h2>
-        <div class="set-card">
-          <label class="set-row">
-            <span><b>예시 데이터 보기</b><small>4주치 예시 기록으로 그래프·달력·리포트를 채워요. 내 기록은 그대로 두고, 끄면 예시만 사라져요</small></span>
-            <input type="checkbox" class="switch" id="set-demo">
-          </label>
+          <p class="page-sub">측정 주기, 알림 소리, 계정과 기록을 관리해요</p>
         </div>
 
         <h2 class="set-group">측정</h2>
@@ -438,6 +429,10 @@
             <span><b>계정</b><small id="set-account">게스트로 이용 중이에요</small></span>
             <a href="#login" class="set-btn" id="set-login">로그인</a>
             <button type="button" class="set-btn" id="set-logout" hidden>로그아웃</button>
+          </div>
+          <div class="set-row" id="set-showcase-row" hidden>
+            <span><b>전시용 기록 만들기</b><small>관리자 계정 전용이에요. 8주 동안 꾸준히 쓴 모습으로 계정 기록(측정·스트레칭·공부)을 다시 채워요. 지금 계정 기록은 지워져요</small></span>
+            <button type="button" class="set-btn" id="set-showcase">기록 만들기</button>
           </div>
           <div class="set-row">
             <span><b>기록 지우기</b><small>이 브라우저에 저장된 측정·스트레칭·공부 기록을 지워요 (계정에 저장된 건 그대로)</small></span>
@@ -525,6 +520,6 @@
   </nav>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-  <script type="module" src="js/app.js?v=98"></script>
+  <script type="module" src="js/app.js?v=100"></script>
 </body>
 </html>
