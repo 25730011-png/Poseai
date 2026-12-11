@@ -128,7 +128,7 @@ python -m http.server 8000      # 또는 VS Code Live Server
 
 - Cloudflare 중계 서버: 설정 → 변수 및 비밀에 Gemini 키(`GEMINI_KEY`)와 심평원 오픈API 키를 넣습니다. 키는 코드에 적지 않습니다.
 - Firebase: `js/app.js`의 Firebase 설정값을 바꾸고, `tools/firebase-rules.txt`를 Firestore 규칙 탭에 붙여 넣습니다. (Firebase 웹 설정값은 공개되어도 되는 값이고, 데이터는 보안 규칙으로 보호합니다.)
-- 파일을 고치면 `index.html`의 `style.css?v=` · `app.js?v=` 숫자를 올려 브라우저 캐시를 피합니다. (현재 `style.css?v=97`, `app.js?v=100`)
+- 파일을 고치면 `index.html`의 `style.css?v=` · `app.js?v=` 숫자를 올려 브라우저 캐시를 피합니다. (현재 `style.css?v=98`, `app.js?v=101`)
 
 ---
 
