@@ -836,7 +836,7 @@ document.addEventListener('pagechange', e => {
 // ===== ⑤ 교정 가이드 (#guide) =====
 // 된 것: 맞춤 스트레칭(data/guide.json), FAQ 챗봇(data/faq.json)
 // 할 일
-// 1. (이미지) guide.json의 image에 pages/asset/ 그림 경로 넣기
+// 1. (이미지) guide.json의 image에 asset/ 그림 경로 넣기
 // 2. (완료) AI 자세 코치 Gemini 연결 - 키는 브라우저에만 저장, 중계 서버는 선택
 // 3. 오픈API(건강보험심사평가원 병원정보서비스)로 지역별 병원 조회
 

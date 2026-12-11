@@ -54,17 +54,17 @@ b, strong { font-weight: 700; }
 /* 아이콘: 선 아이콘을 글자색으로 칠함 */
 .ico { display: inline-block; width: 22px; height: 22px; flex: 0 0 auto; background: currentColor;
   -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
-.i-menu { --i: url(../pages/asset/icons/menu.svg); }       .i-camera { --i: url(../pages/asset/icons/camera.svg); }
-.i-front { --i: url(../pages/asset/icons/front.svg); }     .i-side { --i: url(../pages/asset/icons/side.svg); }
-.i-report { --i: url(../pages/asset/icons/report.svg); }   .i-neck { --i: url(../pages/asset/icons/neck.svg); }
-.i-shoulder { --i: url(../pages/asset/icons/shoulder.svg); } .i-pelvis { --i: url(../pages/asset/icons/pelvis.svg); }
-.i-lock { --i: url(../pages/asset/icons/lock.svg); }       .i-search { --i: url(../pages/asset/icons/search.svg); }
-.i-warn { --i: url(../pages/asset/icons/warn.svg); }       .i-play { --i: url(../pages/asset/icons/play.svg); }
-.i-check { --i: url(../pages/asset/icons/check.svg); }     .i-chev-down { --i: url(../pages/asset/icons/chev-down.svg); }
-.i-chev-right { --i: url(../pages/asset/icons/chev-right.svg); } .i-scan { --i: url(../pages/asset/icons/scan.svg); }
-.i-part-neck { --i: url(../pages/asset/icons/part-neck.svg); } .i-part-shoulder { --i: url(../pages/asset/icons/part-shoulder.svg); }
-.i-chart { --i: url(../pages/asset/icons/chart.svg); } .i-book { --i: url(../pages/asset/icons/book.svg); }
-.i-part-side { --i: url(../pages/asset/icons/part-side.svg); } .i-part-pelvis { --i: url(../pages/asset/icons/part-pelvis.svg); }
+.i-menu { --i: url(../asset/icons/menu.svg); }       .i-camera { --i: url(../asset/icons/camera.svg); }
+.i-front { --i: url(../asset/icons/front.svg); }     .i-side { --i: url(../asset/icons/side.svg); }
+.i-report { --i: url(../asset/icons/report.svg); }   .i-neck { --i: url(../asset/icons/neck.svg); }
+.i-shoulder { --i: url(../asset/icons/shoulder.svg); } .i-pelvis { --i: url(../asset/icons/pelvis.svg); }
+.i-lock { --i: url(../asset/icons/lock.svg); }       .i-search { --i: url(../asset/icons/search.svg); }
+.i-warn { --i: url(../asset/icons/warn.svg); }       .i-play { --i: url(../asset/icons/play.svg); }
+.i-check { --i: url(../asset/icons/check.svg); }     .i-chev-down { --i: url(../asset/icons/chev-down.svg); }
+.i-chev-right { --i: url(../asset/icons/chev-right.svg); } .i-scan { --i: url(../asset/icons/scan.svg); }
+.i-part-neck { --i: url(../asset/icons/part-neck.svg); } .i-part-shoulder { --i: url(../asset/icons/part-shoulder.svg); }
+.i-chart { --i: url(../asset/icons/chart.svg); } .i-book { --i: url(../asset/icons/book.svg); }
+.i-part-side { --i: url(../asset/icons/part-side.svg); } .i-part-pelvis { --i: url(../asset/icons/part-pelvis.svg); }
 
 /* ===== 화면 전환 ===== */
 .page { display: none; }
@@ -227,7 +227,7 @@ b, strong { font-weight: 700; }
 .trend { background: #E8EFE3; color: var(--blue); border-radius: 16px; padding: 13px 18px; font-size: 14px; font-weight: 700; margin-top: -4px; }
 .list-head { display: flex; align-items: center; justify-content: space-between; margin-top: 8px; }
 .list-head .sec-title { margin: 0; }
-.chip-select select { appearance: none; -webkit-appearance: none; border: 0; background: #fff url(../pages/asset/icons/chev-down.svg) right 9px center / 12px no-repeat;
+.chip-select select { appearance: none; -webkit-appearance: none; border: 0; background: #fff url(../asset/icons/chev-down.svg) right 9px center / 12px no-repeat;
   border-radius: 8px; padding: 5px 28px 5px 12px; font-size: 11px; color: var(--muted-2); cursor: pointer; }
 .record-list { background: #fff; border-radius: 18px; padding: 0 18px; margin-top: -8px; }
 .record-list li { display: flex; align-items: center; gap: 10px; padding: 14px 0; border-top: 1px solid #EFEDE5; cursor: pointer; }
@@ -297,7 +297,7 @@ iframe.video-frame { flex: none; width: 100%; height: auto; aspect-ratio: 16 / 9
 .hosp-card { background: #fff; border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 18px; margin-top: -8px; }
 .hosp-selects { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .hosp-selects select { width: 100%; height: 48px; border: 0; border-radius: 11px; padding: 0 30px 0 12px; font-size: 12px; color: var(--muted-2);
-  appearance: none; -webkit-appearance: none; background: var(--bg) url(../pages/asset/icons/chev-down.svg) right 12px center / 12px no-repeat; }
+  appearance: none; -webkit-appearance: none; background: var(--bg) url(../asset/icons/chev-down.svg) right 12px center / 12px no-repeat; }
 .hosp-card .btn { height: 49px; border-radius: 12px; }
 .hosp-list { display: flex; flex-direction: column; margin-top: -6px; }
 .hosp-list:empty { display: none; }
@@ -659,7 +659,7 @@ body:has(.page[data-page="home"].active) { background: #fff; }
 /* ===== v66: 누를 수 있는 곳에 화살표 ===== */
 /* 홈 타일 오른쪽 위 › */
 a.tile:not(.wide)::after { content: ""; position: absolute; top: 16px; right: 14px; width: 22px; height: 22px; border-radius: 50%;
-  background: #fff url(../pages/asset/icons/chev-right.svg) center / 12px no-repeat; box-shadow: 0 1px 3px rgba(22,35,27,.08); }
+  background: #fff url(../asset/icons/chev-right.svg) center / 12px no-repeat; box-shadow: 0 1px 3px rgba(22,35,27,.08); }
 a.tile.big:not(.wide)::after { background-color: rgba(255,255,255,.8); }
 a.tile b { padding-right: 26px; }
 /* 자주 묻는 질문 칩 */
@@ -865,7 +865,7 @@ a.tile b { padding-right: 26px; }
 .focus-sound input { accent-color: var(--blue); }
 #focus-history li.empty { position: relative; padding: 26px 0; font-size: 14px; }
 #focus-history li.empty::before { content: ""; position: absolute; left: 22px; top: 50%; width: 30px; height: 30px; transform: translateY(-50%);
-  background: var(--blue); -webkit-mask: url(../pages/asset/icons/report.svg) center / contain no-repeat; mask: url(../pages/asset/icons/report.svg) center / contain no-repeat; }
+  background: var(--blue); -webkit-mask: url(../asset/icons/report.svg) center / contain no-repeat; mask: url(../asset/icons/report.svg) center / contain no-repeat; }
 
 /* ===== v95: 설정 화면 ===== */
 .set-group { margin: 22px 0 8px; font-size: 13px; font-weight: 700; color: var(--muted); }
