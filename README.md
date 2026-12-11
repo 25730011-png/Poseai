@@ -43,25 +43,30 @@ GitHub 저장소(`25730011-png/Poseai`) 커밋 기록 기준. 최신 버전이 �
 화면은 `index.html` 하나에 section으로 나눠 넣고 주소 끝 `#이름`으로 전환하며, 기능은 모두 `js/app.js`에 있습니다.
 
 ```
-asset/                     그림 파일
-  logo.svg                 로고
-  icons/                   화면 아이콘 (svg)
-  images/                  포즈봇(coach-bot.png), 공부 타이머 그림(study-buddy.png), 스트레칭 동작 그림(stretch/ 7장)
-css/
-  style.css                디자인 (그린 테마, 모바일 화면)
-data/                      앱이 읽는 JSON 6개
-  criteria.json            측정 참고 범위 + 출처
-  guide.json               스트레칭 7개 (방법·주의·횟수·영상·출처)
-  body-parts.json          불편한 부위별 안내
-  combos.json              같이 나타난 자세 패턴
-  faq.json                 자주 묻는 질문
-  hospital-codes.json      병원 찾기 지역·진료과목 코드
-js/
-  app.js                   측정·각도 계산 · 리포트 · 기록·그래프 · 가이드 · 병원 찾기 · 공부 타이머 · FAQ·AI 코치 · 설정 · 로그인
-tools/
-  firebase-rules.txt       Firestore 보안 규칙 (본인만 읽기·쓰기)
-README.md                  이 문서 (변경 이력 · 기획 정리 · 버전 관리 · 주차별 작업 내용)
-index.html                 화면 구조 (배포 주소에서 열리는 화면)
+Poseai/
+├── asset/                       그림 파일
+│   ├── logo.svg                 로고
+│   ├── icons/                   화면 아이콘 (svg)
+│   └── images/
+│       ├── coach-bot.png        포즈봇 (FAQ · AI 자세 코치 버튼)
+│       ├── study-buddy.png      공부 타이머 그림
+│       └── stretch/             스트레칭 동작 그림 7장
+├── css/
+│   └── style.css                디자인 (그린 테마, 모바일 화면)
+├── data/                        앱이 읽는 JSON 6개
+│   ├── criteria.json            측정 참고 범위 + 출처
+│   ├── guide.json               스트레칭 7개 (방법·주의·횟수·영상·출처)
+│   ├── body-parts.json          불편한 부위별 안내
+│   ├── combos.json              같이 나타난 자세 패턴
+│   ├── faq.json                 자주 묻는 질문
+│   └── hospital-codes.json      병원 찾기 지역·진료과목 코드
+├── js/
+│   └── app.js                   측정·각도 계산 · 리포트 · 기록·그래프 · 가이드
+│                                · 병원 찾기 · 공부 타이머 · FAQ·AI 코치 · 설정 · 로그인
+├── tools/
+│   └── firebase-rules.txt       Firestore 보안 규칙 (본인만 읽기·쓰기)
+├── README.md                    이 문서 (변경 이력 · 기획 정리 · 버전 관리 · 주차별 작업)
+└── index.html                   화면 구조 (배포 주소에서 열리는 화면)
 ```
 
 ---
