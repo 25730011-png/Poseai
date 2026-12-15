@@ -326,16 +326,14 @@ PoseAi
 최신 버전부터 적습니다.
 
 #### 기획서 (v0.1) → 지금 (v0.5)
-| 구분 | 기획서 | 지금 | 바꾼 이유 |
+기획서 「(12) 기획 대비 변경 사항」과 같은 내용입니다.
+
+| 구분 | 처음 기획 | 지금 | 바꾼 이유 |
 |---|---|---|---|
-| 결과 표시 | 100점 점수, 양호/주의/확인 권장 | 상태 설명 + 지난번 대비 변화 | 몇 점부터 나쁜지 기준이 없음 |
-| 측정 주기 | 4주 뒤 다시 측정 | 1~2주 (설정에서 선택) | 매일은 스트레칭, 측정은 짧은 주기로 변화 확인 |
-| 거북목 기준 | 15° 미만 | 10° 미만 (RULA 구간) | 연구 구간에 맞춤 |
-| 카메라 | 노트북 웹캠 | 휴대폰·노트북 카메라 | 링크(QR)로 바로 체험 |
-| 화면 | 노트북 웹, 5개 | 모바일 전용, 8개 (+ 로그인·회원가입) | 공부 타이머·FAQ·AI 코치·설정 추가 |
-| 챗봇 | FAQ 버튼 챗봇 | FAQ + Gemini AI 코치 | FAQ에 없는 질문도 답하기 |
-| 로그인 | 선택 기능으로 검토 | Firebase 적용 (선택) | 구글 시트는 보안 문제 |
-| 서비스 설명 | 측정 → 기록 → 교정 가이드 | 진단 · 교정 · 예방 | 공부 타이머가 따로 놀지 않게 |
+| 결과 표시 | 100점 종합 점수와 양호/주의 판정 | 점수 없이 상태 설명(바른 편/조금 벗어남/많이 벗어남)과 지난번 대비 변화(°) | 몇 점부터 나쁜지 정할 근거가 없어서, 연구 기준의 참고 범위와 비교한 상태로만 안내 |
+| 다시 측정 주기 | 4주 뒤 | 1~2주 뒤 (설정에서 선택) | 스트레칭을 하면서 변화를 더 자주 확인 |
+| AI 자세 코치 | Gemini·ChatGPT 중 선택 | Gemini(Flash-Lite) 하나, 연결이 안 되면 FAQ로 대신 답변 | 안정성 |
+| 추가한 기능 | — | 공부 타이머·자세 지킴이, 스트레칭 달력, 로그인·기록 동기화 | 진단 → 교정 → 예방이 한 흐름으로 이어지게 |
 
 #### v0.5 → v0.5 제출본 (2026-12-04 → 12-12)
 | 구분 | 12-04 | 12-12 |
@@ -477,8 +475,44 @@ python -m http.server 8000      # 또는 VS Code Live Server
 
 ## 6. 참고 자료
 
-- McAtamney & Corlett (1993), RULA: a survey method for the investigation of work-related upper limb disorders, *Applied Ergonomics* 24(2)
-- Google AI Edge, MediaPipe Pose Landmarker 가이드
-- 공공데이터포털, 건강보험심사평가원 병원정보서비스 오픈API
-- 건강보험심사평가원 국민관심질병통계 (거북목증후군 진료인원·요양급여비용)
-- 질병관리청 국민건강영양조사, 과학기술정보통신부·NIA 「2025년 스마트폰 과의존 실태조사」
+발표 PPT 「출처 및 참고 자료 ①②」(17~18장), 기획서 출처와 같은 목록입니다.
+
+**뉴스 · 통계**
+- 머니투데이 (2026.05.06) 「254만명 앓는 '국민질환'…10년새 35% 늘었다」 — www.mt.co.kr/thebio/2026/05/06/2026050613592760781
+- 데일리안 (2026.05.26) 「스마트폰 사용에 거북목 환자 급증, 젊다는 이유로 방치하면?」 — www.dailian.co.kr/news/view/1647579
+- 경인일보 (2026.05.19) 「스마트기기 장시간 사용… 모든 세대 빈번」 — www.kyeongin.com/article/1763893
+- 헬스경향 (2026.07.22) 「고개 숙인 고령층, '거북목' 늘어났다…5년간 81.6% 증가」 — www.k-health.com/news/articleView.html?idxno=100202
+- 세계일보 (2025.02.27) 국민건강영양조사 성인 좌식행동 8.3→9.0시간 — www.segye.com/newsView/20250227505767
+- 세계일보 (2026.07.19) 「하루 8시간 앉아 계십니까?…」 — www.segye.com/newsView/20260719500684
+- 머니투데이 (2026.03.27) 과기정통부 · NIA 「2025년 스마트폰 과의존 실태조사」 — www.mt.co.kr/tech/2026/03/27/2026032710122977237
+- 통계 수치는 건강보험심사평가원 국민관심질병통계, 질병관리청 국민건강영양조사 원자료를 인용한 보도 기준
+
+**시장 · 정책**
+- 파이낸셜뉴스 (2026.07.01) 「국내에서만 10조 기대 디지털 헬스케어」 — www.fnnews.com/news/202607011036032616
+- 연구개발특구진흥재단 글로벌 시장동향보고서 (디지털 헬스케어 세계 시장, 기획서 시장 분석 그림)
+- 메디칼타임즈 (2026.01.26) 「식약처, 디지털의료·건강지원기기 제도 시행」 — medicaltimes.com/Main/News/NewsView.html?ID=1167006
+- 식품의약품안전처 (2026.02.12) 의료기기와 웰니스 제품 판단기준 지침서 개정 — www.mfds.go.kr/brd/m_99/view.do?seq=49689
+- 특허청 KIPRIS 등록특허 10-2165429 「체형 분석 방법 및 장치」
+- 특허청 KIPRIS 등록특허 10-2108405 「신체정보, 자세정보 및 관절가동범위 측정 시스템」
+
+**참고 범위 · 스트레칭**
+- McAtamney & Corlett (1993) RULA, *Applied Ergonomics* 24(2) — doi.org/10.1016/0003-6870(93)90080-S
+- 어깨 높이 각도 사진 측정 연구, *Healthcare* (MDPI) 11(23):3099, 2023 — www.mdpi.com/2227-9032/11/23/3099
+- Radiopaedia 「Pelvic obliquity」 — radiopaedia.org/articles/pelvic-obliquity
+- 질병관리청 국가건강정보포털 「거북목 증후군」 — health.kdca.go.kr (건강정보 cntnts_sn=5972)
+- 국민건강보험공단 건강iN 매거진 「그러다 거북목 될라」 — www.nhis.or.kr/magazin/125/html/c05.html
+- 근로복지공단 웹진 「누구나 쉽게 의자로 할 수 있는 허리 운동과 스트레칭」
+- 스트레칭 영상 : 아주대병원TV, 비온뒤, 에스포항병원, 연세와병원, 서울원병원 공식 YouTube
+
+**기술 · 유사 제품** (앱 정보는 각 App Store 소개 기준, 2026.12 확인)
+- Google AI Edge 「MediaPipe Pose Landmarker」 가이드 — ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
+- 공공데이터포털 건강보험심사평가원 병원정보서비스 오픈API — www.data.go.kr
+- Google Gemini API, Firebase, Cloudflare Workers, GitHub Pages 공식 문서
+- App Store 「I POSTURE : AI 체형분석 & 솔루션」 — apps.apple.com/app/id6736387040
+- App Store 「AI 자세분석 (필라테스)」 — apps.apple.com/kr/app/id6723890246
+- App Store 「AI Posture - AI 자세 코치」 — apps.apple.com/kr/app/id6541751619
+- App Store 「PostureScreen Mobile」 — apps.apple.com/app/id405109185
+- Kemtai (웹캠 재활 운동 플랫폼) — kemtai.com
+
+**그림**
+- 동작 그림 · 포즈봇 : ChatGPT 생성 이미지 · 앱 화면 : PoseAi 배포 사이트 캡처
